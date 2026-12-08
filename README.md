@@ -1,7 +1,7 @@
 # Hi, I'm Carrie Graves 👋
 
 I'm an undergraduate at the University of Florida, pursuing dual bachelor's degrees 
-in Computer Science (B.S.) and Psychology (B.A.), with a focus on developmental 
+in Computer Science (B.S.) and Psychology (B.A.), with a focus on behavioral 
 and cognitive neuroscience. My interests center on how the brain develops and
 adapts, particularly in response to technology, and how neural and physiological
 systems support cognition and behavior in dynamic, real-world environments.
